@@ -21,13 +21,13 @@ In this project, we demonstrate the Factory Method Pattern using **devices** as 
 public interface Device {
     void use();
 }
+```
 Device is the product interface that defines a method use().
 
 All concrete devices (Laptop, Smartphone) implement this interface.
 
 ## 3.2 Concrete Products
-java
-Copy code
+```java
 public class Laptop implements Device {
     @Override
     public void use() {
@@ -41,12 +41,13 @@ public class Smartphone implements Device {
         System.out.println("Using a Smartphone");
     }
 }
+```
 Laptop and Smartphone are concrete products implementing Device.
 
 Each product provides its own implementation of the use() method.
 
 ## 3.3 Creator (Abstract Factory)
-java
+```java
 Copy code
 public abstract class DeviceFactory {
     public abstract Device createDevice();
@@ -56,12 +57,14 @@ public abstract class DeviceFactory {
         device.use();
     }
 }
+```
+
 DeviceFactory is the abstract creator class.
 
 It declares the factory method createDevice() and a template method planUsage() which calls the factory method and performs operations on the product.
 
 ## 3.4 Concrete Factories
-java
+``` java
 Copy code
 public class LaptopFactory extends DeviceFactory {
     @Override
@@ -76,10 +79,12 @@ public class SmartphoneFactory extends DeviceFactory {
         return new Smartphone();
     }
 }
+```
+
 Concrete factories override createDevice() to instantiate the corresponding product.
 
 ## 3.5 Client Code
-java
+```java
 Copy code
 public class Main {
     public static void main(String[] args) {
@@ -90,22 +95,15 @@ public class Main {
         smartphoneFactory.planUsage(); // Output: Using a Smartphone
     }
 }
+```
 The client interacts only with the abstract factory and product interface, not with concrete classes.
 
-## 4. Program Execution
-## 4.1 Compilation
-bash
-Copy code
-javac FactoryMethod/*.java
-## 4.2 Run
-bash
-Copy code
-java FactoryMethod.Main
+
 ## 4.3 Output
-css
-Copy code
+```java
 Using a Laptop 💻
 Using a Smartphone 📱
+```
 The program successfully demonstrates the creation and use of different products using the Factory Method Pattern.
 
 ## 5. Advantages of Factory Method Pattern
@@ -127,3 +125,4 @@ Ability to extend the system by simply adding new devices and factories.
 Clear and maintainable code structure following object-oriented principles.
 
 This project provides a foundation for understanding creational design patterns and their practical use in Java applications.
+
