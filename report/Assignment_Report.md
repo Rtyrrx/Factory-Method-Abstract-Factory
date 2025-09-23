@@ -48,7 +48,6 @@ Each product provides its own implementation of the use() method.
 
 ## 3.3 Creator (Abstract Factory)
 ```java
-Copy code
 public abstract class DeviceFactory {
     public abstract Device createDevice();
 
@@ -65,7 +64,6 @@ It declares the factory method createDevice() and a template method planUsage() 
 
 ## 3.4 Concrete Factories
 ``` java
-Copy code
 public class LaptopFactory extends DeviceFactory {
     @Override
     public Device createDevice() {
@@ -85,7 +83,6 @@ Concrete factories override createDevice() to instantiate the corresponding prod
 
 ## 3.5 Client Code
 ```java
-Copy code
 public class Main {
     public static void main(String[] args) {
         DeviceFactory laptopFactory = new LaptopFactory();
@@ -125,4 +122,5 @@ Ability to extend the system by simply adding new devices and factories.
 Clear and maintainable code structure following object-oriented principles.
 
 This project provides a foundation for understanding creational design patterns and their practical use in Java applications.
+
 
