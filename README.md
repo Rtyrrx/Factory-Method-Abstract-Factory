@@ -8,7 +8,6 @@ This project demonstrates the **Factory Method design pattern** in Java using de
 - [Overview](#overview)  
 - [Project Structure](#project-structure)  
 - [How It Works](#how-it-works)  
-- [Usage](#usage)  
 
 ---
 
@@ -47,3 +46,4 @@ FactoryMethod/
 Example output:
 Using a Laptop 💻
 Using a Smartphone 📱
+
